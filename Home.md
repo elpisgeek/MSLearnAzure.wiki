@@ -9,3 +9,4 @@ Test3
 Test4
 Test5 with secret
 Test6 with wrong secret
+Test7
